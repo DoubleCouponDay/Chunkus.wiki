@@ -6,7 +6,4 @@ pub fn gettestbotstoken() -> &'static str {
 
 }
 
-pub fn getchannelid() -> i64 { }
-
-pub fn getuserid() -> i64 { }
-
+pub fn getchannelid() -> u64 { }
